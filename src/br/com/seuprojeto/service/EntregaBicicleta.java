@@ -5,7 +5,7 @@ public class EntregaBicicleta implements Entregavel {
     
     @Override
     public void realizarEntrega() {
-        // mensagem de entrega ecologica [cite: 23]
+        // mensagem de entrega ecologica 
         System.out.println("Zzzt! Entrega ecológica de bicicleta indo até você! 🚲");
     }
 }

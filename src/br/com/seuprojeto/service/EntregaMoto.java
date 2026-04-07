@@ -6,7 +6,7 @@ public class EntregaMoto implements Entregavel {
     // @Override pra garantir que tamo usando o metodo da interface
     @Override
     public void realizarEntrega() {
-        // mensagem de entrega rapida que o pdf pediu [cite: 22]
+        // mensagem de entrega rapida que o pdf pediu 
         System.out.println("VRUM! Entrega rápida motorizada a caminho! 🏍️");
     }
 }

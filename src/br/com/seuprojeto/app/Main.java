@@ -3,6 +3,7 @@ package br.com.seuprojeto.app;
 // main precisa importar a galera toda agr q os pacotes tão separados
 import br.com.seuprojeto.model.Cliente;
 import br.com.seuprojeto.model.Entregador;
+import br.com.seuprojeto.model.Pedido;
 import br.com.seuprojeto.model.Restaurante;
 import br.com.seuprojeto.model.Usuario;
 import br.com.seuprojeto.service.EntregaBicicleta;
